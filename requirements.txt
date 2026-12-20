@@ -1,0 +1,11 @@
+playwright
+beautifulsoup4
+markdownify
+pydantic
+instructor
+google-genai
+tavily-python
+python-dotenv
+tenacity
+rich
+flask

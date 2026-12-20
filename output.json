@@ -1,0 +1,164 @@
+{
+  "generated_at": "2026-12-19T18:25:51.386710+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "results": [
+    {
+      "domain": "postman.com",
+      "status": "success",
+      "data": {
+        "company_overview": "Postman is an API platform for building and using APIs, simplifying each step of the API lifecycle. It streamlines collaboration so developers and organizations can create better APIs faster.",
+        "target_audience": "Developers and organizations building and managing APIs",
+        "contact_emails": [
+          "info@postman.com",
+          "info-jp@postman.com"
+        ],
+        "leadership": [
+          {
+            "name": "Abhinav Asthana",
+            "role": "CEO and Co-founder",
+            "linkedin_url": "https://www.linkedin.com/in/abhinavasthana"
+          },
+          {
+            "name": "Ankit Sobti",
+            "role": "Co-founder",
+            "linkedin_url": "https://www.linkedin.com/in/ankit-sobti"
+          },
+          {
+            "name": "Abhijit Kane",
+            "role": "Co-founder",
+            "linkedin_url": "https://www.linkedin.com/in/abhijitkane"
+          }
+        ],
+        "confidence_score": 0.97
+      },
+      "pages_scraped": [
+        "https://postman.com",
+        "https://postman.com/about",
+        "https://postman.com/team",
+        "https://postman.com/company/contact-us"
+      ],
+      "error": null,
+      "cost": {
+        "input_tokens": 10731,
+        "output_tokens": 222,
+        "estimated_cost_usd": 0.003774
+      }
+    },
+    {
+      "domain": "supabase.com",
+      "status": "success",
+      "data": {
+        "company_overview": "Supabase provides an open-source Postgres development platform equipped with authentication, data APIs, edge functions, realtime data, storage, and vector embeddings. It allows developers to build applications quickly and scale them seamlessly to millions of users.",
+        "target_audience": "Developers building backend applications and web or mobile software",
+        "contact_emails": [
+          "legal@supabase.com",
+          "privacy@supabase.com",
+          "abuse@supabase.com",
+          "security@supabase.com",
+          "help-events@supabase.com"
+        ],
+        "leadership": [
+          {
+            "name": "Tracy Lane",
+            "role": "General Counsel",
+            "linkedin_url": "https://www.linkedin.com/in/tracy-lane-5baa7023"
+          },
+          {
+            "name": "Paul Copplestone",
+            "role": "Co-founder & CEO",
+            "linkedin_url": "https://www.linkedin.com/in/paulcopplestone"
+          },
+          {
+            "name": "Ant Wilson",
+            "role": "Co-founder & CTO",
+            "linkedin_url": "https://www.linkedin.com/in/ant-wilson-46179937"
+          },
+          {
+            "name": "Chris Copplestone",
+            "role": "Group CFO",
+            "linkedin_url": "https://www.linkedin.com/in/chris-copplestone-39a42821"
+          },
+          {
+            "name": "Rory Wilding",
+            "role": "Head of Growth",
+            "linkedin_url": "https://www.linkedin.com/in/rory-wilding-00297a45"
+          },
+          {
+            "name": "Scott Buxton",
+            "role": "Chief Financial Officer",
+            "linkedin_url": null
+          },
+          {
+            "name": "Bil Harmer",
+            "role": "CISO",
+            "linkedin_url": null
+          }
+        ],
+        "confidence_score": 0.96
+      },
+      "pages_scraped": [
+        "https://supabase.com",
+        "https://supabase.com/about",
+        "https://supabase.com/contact-us",
+        "https://supabase.com/pricing"
+      ],
+      "error": null,
+      "cost": {
+        "input_tokens": 11842,
+        "output_tokens": 405,
+        "estimated_cost_usd": 0.004565
+      }
+    },
+    {
+      "domain": "vapi.ai",
+      "status": "partial",
+      "data": {
+        "company_overview": "Vapi provides a unified platform for building, deploying, and monitoring advanced voice AI agents. It handles the underlying infrastructure and orchestration so developers can integrate voice agents into production quickly.",
+        "target_audience": "Builders and developers looking to create and deploy voice AI agents.",
+        "contact_emails": [],
+        "leadership": [
+          {
+            "name": "Jason Mitura",
+            "role": "VP of Software Development",
+            "linkedin_url": "https://www.linkedin.com/in/jasonmitura"
+          },
+          {
+            "name": "Jordan Dearsley",
+            "role": "Co-Founder & CEO",
+            "linkedin_url": "https://www.linkedin.com/in/jordandearsley"
+          },
+          {
+            "name": "Nikhil Gupta",
+            "role": "Co-Founder & CTO",
+            "linkedin_url": null
+          },
+          {
+            "name": "Nathalie Criou",
+            "role": "Vice President of Product Management",
+            "linkedin_url": "https://www.linkedin.com/in/nathalie-criou-4895ab3b5"
+          },
+          {
+            "name": "Vijay Raghunathan",
+            "role": "Vice President of Software Engineering",
+            "linkedin_url": "https://www.linkedin.com/in/vijay-raghunathan-764a31"
+          }
+        ],
+        "confidence_score": 0.81
+      },
+      "pages_scraped": [
+        "https://vapi.ai"
+      ],
+      "error": null,
+      "cost": {
+        "input_tokens": 7467,
+        "output_tokens": 291,
+        "estimated_cost_usd": 0.002968
+      }
+    }
+  ],
+  "total_cost": {
+    "input_tokens": 30040,
+    "output_tokens": 918,
+    "estimated_cost_usd": 0.011307
+  }
+}
